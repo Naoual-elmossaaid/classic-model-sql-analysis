@@ -41,7 +41,7 @@ left join orderdetails o using(productcode)
 where o.productcode is null;
 ```
 
-![No Sales](Produkte_ohne_Verkaeufe.png)
+![No Sales](Produkte_ohne_Verkäufe.png)
 **Insight:**  
 Only one product has no sales, while all others are actively sold.
 
